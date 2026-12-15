@@ -86,10 +86,14 @@ Run proxy regression tests with `npm test` (Node 20+; no dependencies).
 References: [Pages secrets](https://developers.cloudflare.com/pages/functions/bindings/#secrets)
 and [Cache API behavior](https://developers.cloudflare.com/workers/runtime-apis/cache/).
 
-## Privacy policy
+## Privacy and support pages
 
-The homepage links to `public/privacy/index.html`, served at `/privacy/`.
-The policy reflects the backend's [published privacy information](https://do3.musaraj.com/api/v2/privacy),
+The homepage displays support contact details directly and links to
+`public/support/index.html` (served at `/support/`) and `public/privacy/index.html`
+(served at `/privacy/`).
+
+The privacy policy covers the website preview as well as the iOS, macOS, and
+Android apps, and reflects the backend's [published privacy information](https://do3.musaraj.com/api/v2/privacy),
 version `2026-10-06`. Keep the website wording in sync with that source when data
 collection, retention, providers, or deletion behavior changes.
 
