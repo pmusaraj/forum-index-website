@@ -89,8 +89,8 @@ and [Cache API behavior](https://developers.cloudflare.com/workers/runtime-apis/
 ## Privacy and support pages
 
 The homepage displays support contact details directly and links to
-`public/support/index.html` (served at `/support/`) and `public/privacy/index.html`
-(served at `/privacy/`).
+`public/support/index.html` (served at `/support/`), `public/privacy/index.html`
+(served at `/privacy/`), and `public/terms/index.html` (served at `/terms/`).
 
 The privacy policy covers the website preview as well as the iOS, macOS, and
 Android apps, and reflects the backend's [published privacy information](https://do3.musaraj.com/api/v2/privacy),
